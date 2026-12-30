@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Core Coffee Lab &amp; Roastery — Specialty Coffee &amp; Barista Courses, Canggu</title>
+  <meta name="description" content="Core Coffee Lab and Roastery in Tibubeneng, Canggu. Small-batch specialty beans (retail & wholesale), Chemex & filter brews, toasted cinnamon rolls, and hands-on barista & latte art courses. Rated 4.8 (130 reviews).">
+  <meta property="og:title" content="Core Coffee Lab &amp; Roastery — Canggu, Bali">
+  <meta property="og:description" content="Small-batch specialty roastery, filter coffee lab, and hands-on barista & latte art courses in Tibubeneng, Canggu. Mon–Fri 10:00–16:00.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://madbooi.github.io/core-coffee-lab/">
+  <meta property="og:image" content="https://madbooi.github.io/core-coffee-lab/assets/photo-1.jpg">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231A1412'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='28' fill='%23B86634'%3EC%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.1/dist/lenis.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="lab-header">
+    <div class="wrap header-bar">
+      <a href="#top" class="lab-brand" aria-label="Core Coffee Lab Home">
+        <span class="lab-name">CORE COFFEE LAB</span>
+        <span class="lab-mono">ROASTERY · TIBUBENENG</span>
+      </a>
+
+      <nav class="lab-nav" aria-label="Primary navigation">
+        <a href="#programs" data-i18n="navMenu">Roastery &amp; Lab</a>
+        <a href="#gallery" data-i18n="navGal">Inside the Lab</a>
+        <a href="#order" data-i18n="navOrder">Book / Order</a>
+        <a href="#location" data-i18n="navLoc">Location</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="lang-picker">
+          <svg class="lang-globe" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span class="lang-code" id="langCode">EN</span>
+          <svg class="lang-chev" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          <select class="lang-select" id="langSelect" aria-label="Language">
+            <option value="en">EN · English</option>
+            <option value="id">ID · Bahasa Indonesia</option>
+            <option value="ru">RU · Русский</option>
+            <option value="ar">AR · العربية</option>
+            <option value="zh">ZH · 中文</option>
+            <option value="fr">FR · Français</option>
+            <option value="de">DE · Deutsch</option>
+            <option value="nl">NL · Nederlands</option>
+            <option value="ko">KO · 한국어</option>
+            <option value="ja">JA · 日本語</option>
+          </select>
+        </div>
+        <a href="#order" class="btn btn-copper btn-sm" data-i18n="navCta">WhatsApp Lab</a>
+        <button type="button" class="nav-btn" id="navBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation" aria-hidden="true">
+      <div class="wrap mobile-menu-inner">
+        <a href="#programs" data-i18n="navMenu">Roastery &amp; Lab</a>
+        <a href="#gallery" data-i18n="navGal">Inside the Lab</a>
+        <a href="#order" data-i18n="navOrder">Book / Order</a>
+        <a href="#location" data-i18n="navLoc">Location</a>
+        <a href="#order" class="btn btn-copper" data-i18n="navCta">WhatsApp Lab</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Dark Roast Technical Split Hero -->
+    <section class="hero">
+      <div class="wrap hero-layout">
+        <div class="hero-left">
+          <p class="mono-tag" data-i18n="heroTag">MON–FRI · 10:00–16:00 WITA · CANGGU</p>
+          <h1 class="line-mask"><span>Core Coffee Lab &amp; Roastery</span></h1>
+          <p class="hero-copy" data-i18n="heroCopy">
+            Small-batch specialty coffee roaster, Chemex &amp; filter bar, and hands-on barista training studio in Tibubeneng, Canggu. Retail bags, wholesale supply, and filmed pour-over feedback.
+          </p>
+          <div class="hero-btns">
+            <a href="#order" class="btn btn-copper" data-i18n="heroBtn1">Book a Barista Class</a>
+            <a href="#programs" class="btn btn-wire" data-i18n="heroBtn2">Explore Roastery</a>
+          </div>
+          <div class="spec-row">
+            <div class="spec-cell">
+              <span class="spec-k" data-i18n="sp1K">GOOGLE RATING</span>
+              <strong class="num">4.8 ★ (130)</strong>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-k" data-i18n="sp2K">LAB HOURS</span>
+              <strong class="num">Mon–Fri 10–16</strong>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-k" data-i18n="sp3K">SUPPLY</span>
+              <strong data-i18n="sp3V">Retail &amp; Wholesale</strong>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-shot">
+          <img src="assets/photo-1.jpg" alt="Core Coffee Lab and Roastery interior and coffee bar in Canggu" fetchpriority="high" width="1280" height="960">
+          <figcaption class="mono-cap">GG. JEPUN NO.1A · BANJAR TANDEG, TIBUBENENG</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Interactive 3-Tab Lab Programs -->
+    <section class="sec sec-kraft" id="programs">
+      <div class="wrap">
+        <div class="sec-top">
+          <div>
+            <p class="mono-kicker" data-i18n="tabKicker">THREE WAYS TO VISIT</p>
+            <h2 class="line-mask"><span data-i18n="tabTitle">Roasted, brewed, and taught under one roof.</span></h2>
+          </div>
+          <div class="tab-bar" role="tablist" aria-label="Core Coffee Lab offerings">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="courses" data-i18n="tab1">Barista Courses</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="roastery" data-i18n="tab2">Roastery &amp; Beans</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="bar" data-i18n="tab3">Coffee Bar &amp; Bakes</button>
+          </div>
+        </div>
+
+        <!-- Tab 1: Courses -->
+        <div class="tab-panel active" id="panel-courses" role="tabpanel">
+          <div class="grid-3">
+            <article class="lab-card">
+              <span class="card-code num">LAB-01</span>
+              <h3 data-i18n="c1T">Latte Art &amp; Milk Texturing</h3>
+              <p data-i18n="c1D">Hands-on steam wand control, microfoam consistency, and clean pours. Instructors film your pours so you can see and fix wrist angle immediately.</p>
+              <a href="#order" class="card-link" data-preset="course-latte" data-i18n="cAsk">Reserve via WhatsApp →</a>
+            </article>
+            <article class="lab-card">
+              <span class="card-code num">LAB-02</span>
+              <h3 data-i18n="c2T">Manual Brew &amp; Chemex Lab</h3>
+              <p data-i18n="c2D">Dial in grind size, water temperature, and bloom ratios on Chemex and V60 pour-overs using freshly roasted single-origin Indonesian lots.</p>
+              <a href="#order" class="card-link" data-preset="course-brew" data-i18n="cAsk">Reserve via WhatsApp →</a>
+            </article>
+            <article class="lab-card">
+              <span class="card-code num">LAB-03</span>
+              <h3 data-i18n="c3T">Barista Fundamentals</h3>
+              <p data-i18n="c3D">Espresso extraction, dosing, dialing-in workflow, and bar speed for home brewers or café teams training in Bali.</p>
+              <a href="#order" class="card-link" data-preset="course-barista" data-i18n="cAsk">Reserve via WhatsApp →</a>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 2: Roastery -->
+        <div class="tab-panel" id="panel-roastery" role="tabpanel" hidden>
+          <div class="grid-3">
+            <article class="lab-card">
+              <span class="card-code num">250G / 1KG</span>
+              <h3 data-i18n="r1T">Bali &amp; Nusantara Single Origins</h3>
+              <p data-i18n="r1D">Small-batch filter and espresso roasts profiled in-house in Tibubeneng. Whole bean or ground to match your home brewer.</p>
+              <a href="#order" class="card-link" data-preset="beans-retail" data-i18n="rAsk">Order Beans on WhatsApp →</a>
+            </article>
+            <article class="lab-card">
+              <span class="card-code num">WHOLESALE</span>
+              <h3 data-i18n="r2T">Café &amp; Villa Bean Supply</h3>
+              <p data-i18n="r2D">Consistent weekly roasting schedules for Canggu cafés, boutiques, and private villas, plus calibration support for your staff.</p>
+              <a href="#order" class="card-link" data-preset="beans-wholesale" data-i18n="rSample">Request Tasting Sample →</a>
+            </article>
+            <article class="lab-card">
+              <span class="card-code num">CUSTOM</span>
+              <h3 data-i18n="r3T">Custom House Blends</h3>
+              <p data-i18n="r3D">Work directly with our roaster to build a balanced milk-friendly espresso blend tailored to your café menu.</p>
+              <a href="#order" class="card-link" data-preset="beans-wholesale" data-i18n="rSample">Request Tasting Sample →</a>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 3: Coffee Bar -->
+        <div class="tab-panel" id="panel-bar" role="tabpanel" hidden>
+          <div class="grid-3">
+            <article class="lab-card">
+              <span class="card-code num">FILTER BAR</span>
+              <h3 data-i18n="b1T">Chemex &amp; Pour-Over</h3>
+              <p data-i18n="b1D">Clean, aromatic filter brews pulled from our current roastery rotation — calm studio seating for slow weekday mornings.</p>
+              <a href="#location" class="card-link" data-i18n="bVisit">See Lab Directions →</a>
+            </article>
+            <article class="lab-card">
+              <span class="card-code num">ESPRESSO</span>
+              <h3 data-i18n="b2T">Flat Whites &amp; Cold Brews</h3>
+              <p data-i18n="b2D">Dialed-in espresso drinks with dairy or oat milk, served dine-in or takeaway Monday through Friday.</p>
+              <a href="#location" class="card-link" data-i18n="bVisit">See Lab Directions →</a>
+            </article>
+            <article class="lab-card">
+              <span class="card-code num">BAKERY</span>
+              <h3 data-i18n="b3T">Toasted Cinnamon Rolls</h3>
+              <p data-i18n="b3D">Guest-favorite bakery pairings warmed to order — crisp caramelized edges made for a morning filter coffee.</p>
+              <a href="#order" class="card-link" data-preset="visit" data-i18n="bReserve">Message the Bar →</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portrait Lab Gallery -->
+    <section class="sec sec-dark" id="gallery">
+      <div class="wrap">
+        <div class="sec-top">
+          <div>
+            <p class="mono-kicker kicker-copper" data-i18n="galKicker">REAL PHOTOS · @CORE.COFFEELAB</p>
+            <h2 class="line-mask"><span data-i18n="galTitle">Inside the Tibubeneng studio.</span></h2>
+          </div>
+          <a href="https://instagram.com/core.coffeelab" target="_blank" rel="noopener" class="ig-btn">@core.coffeelab ↗</a>
+        </div>
+
+        <div class="reel-grid">
+          <figure class="reel-card">
+            <img src="assets/photo-2.jpg" alt="Core Coffee Lab specialty coffee pour and bar detail" loading="lazy" width="1200" height="1600">
+          </figure>
+          <figure class="reel-card">
+            <img src="assets/photo-4.jpg" alt="Core Coffee Lab barista training session" loading="lazy" width="900" height="1600">
+          </figure>
+          <figure class="reel-card">
+            <img src="assets/photo-5.jpg" alt="Core Coffee Lab roasted coffee and brewing equipment" loading="lazy" width="900" height="1600">
+          </figure>
+          <figure class="reel-card">
+            <img src="assets/photo-6.jpg" alt="Core Coffee Lab espresso and bakery pairing" loading="lazy" width="900" height="1600">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive WhatsApp Booking & Bean Order Builder -->
+    <section class="sec sec-kraft" id="order">
+      <div class="wrap order-grid">
+        <div class="order-copy">
+          <p class="mono-kicker" data-i18n="ordKicker">DIRECT WHATSAPP DESK</p>
+          <h2 class="line-mask"><span data-i18n="ordTitle">Book a class or order fresh-roasted beans.</span></h2>
+          <p data-i18n="ordP">
+            Tell us what you need — a 1-on-1 latte art session, a Chemex workshop, retail bags, or a wholesale sample for your café — and we will reply directly on WhatsApp.
+          </p>
+          <blockquote class="lab-quote">
+            <p data-i18n="ordQuote">"Calm, focused roastery space. My instructor even filmed my latte art pours so I could see how to improve every cup — and the toasted cinnamon roll was a highlight."</p>
+            <footer class="mono-cap">— GOOGLE MAPS REVIEW · 4.8 ★ (130 REVIEWS)</footer>
+          </blockquote>
+        </div>
+
+        <form class="order-form" id="coreForm" novalidate>
+          <h3 data-i18n="fHead">Build Your WhatsApp Request</h3>
+          <label>
+            <span data-i18n="fType">What are you looking for?</span>
+            <select id="cType">
+              <option value="Latte Art & Milk Texturing Course">Latte Art &amp; Milk Texturing Course</option>
+              <option value="Manual Brew & Chemex Workshop">Manual Brew &amp; Chemex Workshop</option>
+              <option value="Barista Fundamentals Course">Barista Fundamentals Course</option>
+              <option value="Retail Roasted Beans (250g / 1kg)">Retail Roasted Beans (250g / 1kg)</option>
+              <option value="Wholesale Café / Villa Bean Inquiry">Wholesale Café / Villa Bean Inquiry</option>
+              <option value="Coffee Bar Visit / Tasting">Coffee Bar Visit / Tasting</option>
+            </select>
+          </label>
+          <div class="form-2">
+            <label>
+              <span data-i18n="fDate">Preferred Weekday (Mon–Fri)</span>
+              <input type="date" id="cDate">
+            </label>
+            <label>
+              <span data-i18n="fPeople">People / Bags</span>
+              <input type="text" id="cQty" placeholder="e.g. 2 people or 2x 250g">
+            </label>
+          </div>
+          <label>
+            <span data-i18n="fName">Your Name</span>
+            <input type="text" id="cName" placeholder="e.g. Alex" autocomplete="name">
+          </label>
+          <label>
+            <span data-i18n="fNotes">Notes (grind size, skill level, café name)</span>
+            <input type="text" id="cNotes" placeholder="Beginner, interested in pour-over">
+          </label>
+          <button type="submit" class="btn btn-wa btn-full" data-i18n="fSubmit">Send Request on WhatsApp</button>
+          <p class="form-hint num">WhatsApp: +62 877-8775-5216 · Mon–Fri 10:00–16:00</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Location & Map -->
+    <section class="sec sec-dark" id="location">
+      <div class="wrap loc-grid">
+        <div class="loc-details">
+          <p class="mono-kicker kicker-copper" data-i18n="locKicker">BANJAR TANDEG · TIBUBENENG</p>
+          <h2 class="line-mask"><span data-i18n="locTitle">Quiet Canggu lane, five minutes from Berawa.</span></h2>
+          <dl class="lab-specs">
+            <div>
+              <dt data-i18n="lAddr">Address</dt>
+              <dd>Gg. Jepun No.1a, Banjar Tandeg, Tibubeneng, Kec. Kuta Utara, Kabupaten Badung, Bali 80361</dd>
+            </div>
+            <div>
+              <dt data-i18n="lHours">Opening Hours</dt>
+              <dd class="num" data-i18n="lHoursVal">Monday – Friday: 10:00 – 16:00 WITA (Sat–Sun Closed)</dd>
+            </div>
+            <div>
+              <dt>WhatsApp</dt>
+              <dd><a href="https://wa.me/6287787755216" target="_blank" rel="noopener" class="num copper-link">+62 877-8775-5216</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="map-box">
+          <iframe
+            title="Core Coffee Lab and Roastery Google Map"
+            src="https://maps.google.com/maps?q=Core+Coffee+Lab+and+Roastery+Tibubeneng+Canggu+Bali&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+          <a
+            class="map-open-bar"
+            href="https://www.google.com/maps/place/Core+Coffee+Lab+and+Roastery/@-8.6456312,115.1523842,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd247dd44454ed1:0xd49f6bc49d96cf35!8m2!3d-8.6456312!4d115.1523842!16s%2Fg%2F11qgdmb1rp?authuser=0&hl=en"
+            target="_blank"
+            rel="noopener"
+            data-i18n="openMaps">
+            Open in Google Maps ↗
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lab-footer">
+    <div class="wrap foot-bar">
+      <span class="mono-cap">CORE COFFEE LAB &amp; ROASTERY · TIBUBENENG, BALI</span>
+      <a href="https://wa.me/6287787755216" target="_blank" rel="noopener" class="num copper-link">+62 877-8775-5216</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrambleTextPlugin.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.1/dist/lenis.min.js" defer></script>
+  <a class="wa-float" href="https://wa.me/6287787755216?text=Hi%20Core%20Coffee%20Lab%2C%20I%27d%20like%20to%20ask%20about%20barista%20courses%20or%20roasted%20beans." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.84 11.84 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.83 9.83 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.46-4.44 9.9-9.88 9.9zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+  </a>
+  <script src="i18n.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
